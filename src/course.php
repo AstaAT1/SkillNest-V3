@@ -9,10 +9,6 @@ if (!$course) {
     exit('Course not found');
 }
 
-$req2 = $pdo->prepare("SELECT l.id , l.course_id , l.title , l.position , l.duration_minutes  from lessons l WHERE l.course_id = :id  ORDER BY l.position ASC");
-$req2->execute(['id' => $course_id]);
-$lessons = $req2->fetchAll();
-
 
 ?>
 <!DOCTYPE html>
@@ -67,43 +63,6 @@ $lessons = $req2->fetchAll();
             </div>
 
         </div>
-
-        <!-- Course lessons -->
-<section class="bg-white rounded-xl shadow-sm p-8 mt-6">
-
-    <h2 class="text-2xl font-bold text-slate-900 mb-6">
-        Course Content
-    </h2>
-
-    <div class="space-y-3">
-
-        <?php foreach ($lessons as $lesson): ?>
-
-            <div class="flex items-center justify-between border border-gray-200 rounded-lg p-4">
-
-                <div class="flex items-center gap-4">
-
-                    <span class="bg-blue-100 text-blue-600 font-bold rounded-lg px-4 py-2">
-                        <?= htmlspecialchars($lesson['position']) ?>
-                    </span>
-
-                    <h3 class="font-semibold text-slate-800">
-                        <?= htmlspecialchars($lesson['title']) ?>
-                    </h3>
-
-                </div>
-
-                <span class="text-gray-500 text-sm">
-                    <?= htmlspecialchars($lesson['duration_minutes']) ?> min
-                </span>
-
-            </div>
-
-        <?php endforeach; ?>
-
-    </div>
-
-</section>
 
     </main>
 

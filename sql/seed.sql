@@ -66,38 +66,6 @@ VALUES
 ('Imane', 'imane@skillnest.com', '$2y$10$mCwvCphTc1P6JSYHXtu.B.qYfatbxcVUXXz4j7yNRo7EVL/Nkm/FC', 'apprenant'),
 ('Omar', 'omar@skillnest.com', '$2y$10$mCwvCphTc1P6JSYHXtu.B.qYfatbxcVUXXz4j7yNRo7EVL/Nkm/FC', 'apprenant');
 
--- Insert 18 lessons for 6 published courses
-INSERT INTO lessons (course_id, title, position, duration_minutes)
-VALUES
-    -- JavaScript Fundamentals
-    (1, 'Introduction to JavaScript', 1, 30),
-    (1, 'Variables and Data Types', 2, 45),
-    (1, 'Functions and Control Flow', 3, 60),
-
-    -- Introduction to AI
-    (6, 'Introduction to Artificial Intelligence', 1, 30),
-    (6, 'Types of Artificial Intelligence', 2, 45),
-    (6, 'Real World AI Applications', 3, 40),
-
-    -- Cybersecurity Fundamentals
-    (10, 'Introduction to Cybersecurity', 1, 30),
-    (10, 'Common Security Threats', 2, 45),
-    (10, 'Security Best Practices', 3, 60),
-
-    -- Python for Data Science
-    (14, 'Introduction to Python', 1, 30),
-    (14, 'Python Data Structures', 2, 45),
-    (14, 'Data Analysis with Pandas', 3, 60),
-
-    -- Docker Fundamentals
-    (18, 'Introduction to Docker', 1, 30),
-    (18, 'Docker Images and Containers', 2, 45),
-    (18, 'Docker Volumes and Networks', 3, 60),
-
-    -- Cloud Computing Basics
-    (22, 'Introduction to Cloud Computing', 1, 30),
-    (22, 'Cloud Service Models', 2, 45),
-    (22, 'Cloud Deployment Models', 3, 40);
 
 -- Insert 20 enrollments for 8 learners
 INSERT INTO enrollments (user_id, course_id, progress)
